@@ -1,0 +1,30 @@
+
+{
+  "name": "rapheel-wakeword-plugin-kookielback-design",
+  "version": "0.1.0",
+  "description": "Native Android wake-word detection plugin for RAPHEEL",
+  "main": "dist/plugin.js",
+  "types": "dist/definitions.d.ts",
+  "files": [
+    "dist/",
+    "android/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "capacitor",
+    "android",
+    "wake-word",
+    "rapheel"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
